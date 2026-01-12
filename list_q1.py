@@ -1,0 +1,3 @@
+names = ["praphul", "gowda", "python", "student"]
+upper_names = [name.upper() for name in names]
+print(upper_names)
